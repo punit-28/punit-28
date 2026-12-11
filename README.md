@@ -17,8 +17,9 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-punit--28-6366f1?style=for-the-badge&logo=github&logoColor=white&labelColor=0f172a)](https://github.com/punit-28)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Punit%20Mundotiya-0ea5e9?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f172a)](https://www.linkedin.com/in/punit-mundotiya-621a84339/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Knight%20%F0%9F%9B%A1%EF%B8%8F-f59e0b?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0f172a)](https://leetcode.com/u/YOUR_LEETCODE_USERNAME/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Knight%20%F0%9F%9B%A1%EF%B8%8F-f59e0b?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0f172a)](https://leetcode.com/u/Punit_Mundotiya/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-a78bfa?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0f172a)](https://punitmundotiya.vercel.app/)
+[![X](https://img.shields.io/badge/X-PunitP52603-111827?style=for-the-badge&logo=x&logoColor=white&labelColor=0f172a)](https://x.com/PunitP52603)
 [![Gmail](https://img.shields.io/badge/Gmail-Contact-ef4444?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0f172a)](mailto:punitmundotiya24@gmail.com)
 
 </div>
@@ -103,7 +104,7 @@ const punit = {
 <tr>
 <td width="50%" valign="top">
 
-### 🧵 [HCR Textile](https://github.com/punit-28?tab=repositories)
+### 🧵 [HCR Textile](https://hcrtextile.in) · [Source Code](https://github.com/punit-28/HCRTextile)
 **Production E-Commerce Platform** — live on a custom domain, serving real customers.
 
 - 🔐 NextAuth.js authentication
@@ -119,7 +120,7 @@ const punit = {
 </td>
 <td width="50%" valign="top">
 
-### 🛒 [BajriX Marketplace](https://github.com/punit-28?tab=repositories)
+### 🛒 [BajriX Marketplace](https://github.com/punit-28/bajrix-marketplace)
 **Full-stack marketplace** with a Java backend and relational DB.
 
 - ⚛️ React frontend
@@ -135,7 +136,7 @@ const punit = {
 <tr>
 <td width="50%" valign="top">
 
-### 📊 [Velozity Dashboard](https://github.com/punit-28?tab=repositories)
+### 📊 [Velozity Dashboard](https://github.com/punit-28/velozity-dashboard)
 **Full-stack project dashboard** for managing and tracking work.
 
 - ⚛️ React + Node.js
@@ -148,7 +149,7 @@ const punit = {
 </td>
 <td width="50%" valign="top">
 
-### 🤖 [Candidate Data Engine](https://github.com/punit-28?tab=repositories)
+### 🤖 [Candidate Data Engine](https://github.com/punit-28/candidate-transformer)
 **AI data pipeline** unifying CSV, JSON, GitHub and PDF resume data.
 
 - 🧪 Pydantic-validated schema
@@ -165,7 +166,7 @@ const punit = {
 <tr>
 <td colspan="2" valign="top">
 
-### 📡 [Digital Signal Encoder / Decoder](https://github.com/punit-28?tab=repositories)
+### 📡 [Digital Signal Encoder / Decoder](https://github.com/punit-28/Line_encoding)
 C++17 implementation of **NRZ-L/I, Manchester, AMI, B8ZS, HDB3**, plus **PCM** and **Delta Modulation**. Polymorphic OOP architecture with an interactive CLI and SVG waveform visualizations.
 
 ![C++](https://img.shields.io/badge/C++17-0f172a?style=flat-square&logo=cplusplus&logoColor=22d3ee)
@@ -211,12 +212,12 @@ C++17 implementation of **NRZ-L/I, Manchester, AMI, B8ZS, HDB3**, plus **PCM** a
 
 <div align="center">
 
-[![Rating](https://img.shields.io/badge/CONTEST%20RATING-1880-6366f1?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0f172a)](https://leetcode.com/u/YOUR_LEETCODE_USERNAME/)
-[![Badge](https://img.shields.io/badge/BADGE-KNIGHT%20%F0%9F%9B%A1%EF%B8%8F-f59e0b?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0f172a)](https://leetcode.com/u/YOUR_LEETCODE_USERNAME/)
-[![Rank](https://img.shields.io/badge/RANK-TOP%205%25-22d3ee?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0f172a)](https://leetcode.com/u/YOUR_LEETCODE_USERNAME/)
-[![Solved](https://img.shields.io/badge/SOLVED-1200%2B-a78bfa?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0f172a)](https://leetcode.com/u/YOUR_LEETCODE_USERNAME/)
+[![Rating](https://img.shields.io/badge/CONTEST%20RATING-1880-6366f1?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0f172a)](https://leetcode.com/u/Punit_Mundotiya/)
+[![Badge](https://img.shields.io/badge/BADGE-KNIGHT%20%F0%9F%9B%A1%EF%B8%8F-f59e0b?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0f172a)](https://leetcode.com/u/Punit_Mundotiya/)
+[![Rank](https://img.shields.io/badge/RANK-TOP%205%25-22d3ee?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0f172a)](https://leetcode.com/u/Punit_Mundotiya/)
+[![Solved](https://img.shields.io/badge/SOLVED-1200%2B-a78bfa?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0f172a)](https://leetcode.com/u/Punit_Mundotiya/)
 
-[![LeetCode Stats](https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Fira%20Code&ext=heatmap)](https://leetcode.com/u/YOUR_LEETCODE_USERNAME/)
+[![LeetCode Stats](https://leetcard.jacoblin.cool/Punit_Mundotiya?theme=dark&font=Fira%20Code&ext=heatmap)](https://leetcode.com/u/Punit_Mundotiya/)
 
 </div>
 
@@ -271,6 +272,7 @@ B.Tech in Information Technology · CGPA 7.29 / 10 · 2024 – 2028
 [![LinkedIn](https://img.shields.io/badge/Connect%20on-LinkedIn-0ea5e9?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f172a)](https://www.linkedin.com/in/punit-mundotiya-621a84339/)
 [![Email](https://img.shields.io/badge/Send-Email-ef4444?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0f172a)](mailto:punitmundotiya24@gmail.com)
 [![Portfolio](https://img.shields.io/badge/View-Portfolio-a78bfa?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0f172a)](https://punitmundotiya.vercel.app/)
+[![X](https://img.shields.io/badge/Follow%20on-X-111827?style=for-the-badge&logo=x&logoColor=white&labelColor=0f172a)](https://x.com/PunitP52603)
 
 *"First, solve the problem. Then, write the code."*
 
